@@ -1,10 +1,10 @@
 # Loon for iOS 配置文件
 # 描述：个人使用的 Loon 配置文件，可根据实际需求进行调整。
-# 日期: 2026-09-23 00:00
+# 日期: 2026-12-05 00:00
 # 作者: sooyaaabo（恩秀）
 # 版本: 3.5.1(998)
 # 主页: https://github.com/sooyaaabo/LoonLab/blob/main/README.md
-# 插件: https://loonlab.103516.xyz/Plugin/
+# 插件: null
 # App图标库: https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App-Icon.json
 # Flag图标库: https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/Flag-Icon.json
 # Loon官方文档: https://nsloon.app/docs/intro
@@ -56,9 +56,9 @@ proxy-test-url = http://latency-test.skk.moe/endpoint
 # 资源解析器
 resource-parser = https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-parser.loon.min.js
 # GeoIP数据库
-geoip-url = https://loon.103516.xyz/GeoData/Country-Masaiki.mmdb
+geoip-url = https://geodata.kelee.one/Country-Masaiki.mmdb
 # ASN数据库
-ipasn-url = https://loon.103516.xyz/GeoData/GeoLite2-ASN-P3TERX.mmdb
+ipasn-url = https://geodata.kelee.one/GeoLite2-ASN-P3TERX.mmdb
 # 绕过代理
 skip-proxy = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local,e.crashlynatics.com
 # 绕过路由
@@ -95,7 +95,6 @@ Rare Areas = select,Sub-RA,img-url = https://raw.githubusercontent.com/sooyaaabo
 Apple = select,DIRECT,Hong Kong,Macao,Taiwan,Japan,South Korea,Singapore,United States,img-url = https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Apple-02.png
 AI = select,Global,United States,Japan,South Korea,Singapore,img-url = https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Anthropic.png
 TikTok = select,Global,Hong Kong,Taiwan,Japan,South Korea,Singapore,United States,img-url = https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/TikTok-02.png
-CryptoCurrency = select,Global,Hong Kong,Taiwan,Japan,South Korea,Singapore,United States,img-url = https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Bitcoin-02.png
 Telegram = select,Global,Hong Kong,Taiwan,Japan,South Korea,Singapore,United States,img-url = https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Telegram-01.png
 GitHub = select,Global,Hong Kong,Taiwan,Japan,South Korea,Singapore,United States,img-url = https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/GitHub-02.png
 Google = select,Global,Hong Kong,Taiwan,Japan,South Korea,Singapore,United States,img-url = https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Google.png
@@ -123,12 +122,10 @@ FINAL,Global
 # 请勿修改CN REGION规则的排序甚至删除
 
 [Remote Rule]
-https://loon.103516.xyz/Rule/BlockAds.lsr, policy=REJECT, tag=BlockAds, enabled=true
 https://rule.kelee.one/Loon/WeChat.lsr, policy=DIRECT, tag=WeChat, enabled=true
-https://loon.103516.xyz/Rule/Apple.lsr, policy=Apple, tag=Apple, enabled=true
-https://loon.103516.xyz/Rule/AI.lsr, policy=AI, tag=AI, enabled=true
-https://loon.103516.xyz/Rule/TikTok.lsr, policy=TikTok, tag=TikTok, enabled=true
-https://loon.103516.xyz/Rule/CryptoCurrency.lsr, policy=CryptoCurrency, tag=CryptoCurrency, enabled=true
+https://rule.kelee.one/Loon/Apple.lsr, policy=Apple, tag=Apple, enabled=true
+https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=AI, tag=AI, enabled=true
+https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=TikTok, tag=TikTok, enabled=true
 https://rule.kelee.one/Loon/Telegram.lsr, policy=Telegram, tag=Telegram, enabled=true
 https://rule.kelee.one/Loon/GitHub.lsr, policy=GitHub, tag=GitHub, enabled=true
 https://rule.kelee.one/Loon/Google.lsr, policy=Google, tag=Google, enabled=true
@@ -165,9 +162,9 @@ fc513sh2-6ed6.aws-agent.com = 21492sh1-b2d1.apt-agent.dev
 https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx, pin=true, enabled=true
 https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, pin=true, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx, pin=true, enabled=true
-https://loon.103516.xyz/Plugin/Sub-Store.lpx, policy=Global, enabled=true
-https://loon.103516.xyz/Plugin/Script-Hub.lpx, policy=Global, enabled=true
-https://loon.103516.xyz/Plugin/BoxJs.lpx, policy=Global, enabled=true
+https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon.plugin, policy=故障转移, enabled=true
+https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.beta.loon.plugin, policy=故障转移, enabled=true
+https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.loon.plugin, policy=故障转移, enabled=true
 https://loon.103516.xyz/Plugin/WebPage.lpx
 https://loon.103516.xyz/Plugin/BlockAds.lpx
 https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx
