@@ -162,11 +162,9 @@ fc513sh2-6ed6.aws-agent.com = 21492sh1-b2d1.apt-agent.dev
 https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx, pin=true, enabled=true
 https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, pin=true, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx, pin=true, enabled=true
-https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon.plugin, policy=故障转移, enabled=true
+https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon.plugin, policy=Global, enabled=true
 https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.beta.loon.plugin, policy=故障转移, enabled=true
-https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.loon.plugin, policy=故障转移, enabled=true
-https://loon.103516.xyz/Plugin/WebPage.lpx
-https://loon.103516.xyz/Plugin/BlockAds.lpx
+https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.loon.plugin, policy=Global, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/AppleWeatherEnhancer.lpx
@@ -175,7 +173,7 @@ https://kelee.one/Tool/Loon/Lpx/Jump_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/QQ_Redirect.lpx
 https://kelee.one/Tool/Loon/Lpx/QQMusic_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/YouTube_remove_ads.lpx
-https://loon.103516.xyz/Plugin/BaiduNetDisk.lpx
+https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/Dewu_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx
@@ -197,11 +195,8 @@ https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/YouKu_Video_remove_ads.lpx
-https://loon.103516.xyz/Plugin/SkipProxy.lpx
 https://kelee.one/Tool/Loon/Lpx/MangoTV_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/YYVoiceTool_remove_ads.lpx
-https://loon.103516.xyz/Plugin/X_Web.lpx
-https://loon.103516.xyz/Plugin/DouBan.lpx
 https://kelee.one/Tool/Loon/Lpx/LOL_Bible_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/ZhuanZhuan_remove_ads.lpx
 https://kelee.one/Tool/Loon/Lpx/PerfectWorldEsport_remove_ads.lpx
